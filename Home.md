@@ -3,7 +3,7 @@
 
 Pixel font
 Geronimo Fonts. (n.d.). Square Deal Font. https://www.1001freefonts.com/square-deal.font 
-***
+*
 
 Character Sprites
 Analog Studios. (2021, Sep 22). forrestSprites_ https://analogstudios.itch.io/forestsprites 
